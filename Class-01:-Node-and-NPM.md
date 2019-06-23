@@ -16,3 +16,9 @@ let {readFile} = require("fs"); readFile("file.txt", "utf8", (error, text) => {
 if (error) throw error;
 console.log("The file contains:", text); });
 ```
+* A similar function, writeFile, is used to write a file to disk.
+```javascript
+const {writeFile} = require("fs"); writeFile("graffiti.txt", "Node was here", err => {
+if (err) console.log(`Failed to write file: ${err}`);
+else console.log("File written."); });
+```
