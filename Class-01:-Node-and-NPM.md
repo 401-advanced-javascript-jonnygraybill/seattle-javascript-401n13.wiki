@@ -9,4 +9,10 @@
 ### Modules
 
 * When require is called, Node has to resolve the given string to an actual file that it can load. Pathnames that start with /, ./, or ../ are resolved relative to the current module’s path, where . stands for the current directory, ../ for one directory up, and / for the root of the file system. So if you ask for "./graph" from the file /tmp/robot/robot.js, Node will try to load the file /tmp/robot/graph.js.
-* 
+* One of the most commonly used built-in modules in Node is the fs module, which stands for file system. It exports functions for working with files and directories.
+For example, the function called readFile reads a file and then calls a call- back with the file’s contents.
+```javascript
+let {readFile} = require("fs"); readFile("file.txt", "utf8", (error, text) => {
+if (error) throw error;
+console.log("The file contains:", text); });
+```
