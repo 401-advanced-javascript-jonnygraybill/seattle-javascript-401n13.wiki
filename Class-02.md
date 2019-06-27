@@ -50,7 +50,7 @@ var myObj = {
 	// ...
 };
 ```
- * The constructed form looks like this:
+   * The constructed form looks like this:
 
 ```JavaScript
 var myObj = new Object();
