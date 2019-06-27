@@ -42,7 +42,7 @@ console.log(msg); // Hello, my name is George
 
 * Objects come in two forms: the declarative (literal) form, and the constructed form.
 
-** The literal syntax for an object looks like this:
+ * The literal syntax for an object looks like this:
 
 ```JavaScript
 var myObj = {
@@ -50,7 +50,7 @@ var myObj = {
 	// ...
 };
 ```
-** The constructed form looks like this:
+ * The constructed form looks like this:
 
 ```JavaScript
 var myObj = new Object();
