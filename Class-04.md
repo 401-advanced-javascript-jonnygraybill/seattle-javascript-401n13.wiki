@@ -17,11 +17,11 @@
 * Some Benefits of Data Modeling for Organizations are:
 
   - Higher quality software development.
-- Reduced costs.
-- Faster time to market.
-- Clear understanding of scope, vocabulary, and other development elements.
-- Better application and database performance.
-- High quality documentation.
-- Fewer errors in software.
-- Fewer data errors across organizational systems.
-- Better risk management.
+  - Reduced costs.
+  - Faster time to market.
+  - Clear understanding of scope, vocabulary, and other development elements.
+  - Better application and database performance.
+  - High quality documentation.
+  - Fewer errors in software.
+  - Fewer data errors across organizational systems.
+  - Better risk management.
