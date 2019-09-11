@@ -24,4 +24,12 @@ class Search extends Component {
 setState({ searchTerm: event.target.value })
 ```
 
-* 
+* This is basically kicking off a process that React calls reconciliation. The reconciliation process is the way React updates the DOM, by making changes to the component based on the change in state. When the request to setState() is triggered, React creates a new tree containing the reactive elements in the component (along with the updated state). This tree is used to figure out how the Search component’s UI should change in response to the state change by comparing it with the elements of the previous tree. React knows which changes to implement and will only update the parts of the DOM where necessary. 
+
+* In summation:
+  * We have a search component that displays a search term
+  * That search term is currently empty
+  * The user submits a search term
+  * That term is captured and stored by setState as a value
+  * Reconciliation takes place and React notices the change in value
+  * React instructs the search component to update the value and the search term is merged in
