@@ -48,4 +48,33 @@ function ExampleWithManyStates() {
 
 * React provides a few built-in Hooks like useState. You can also create your own Hooks to reuse stateful behavior between different components.
 
-### Oof
+### Using the Effect Hook
+
+* The Effect Hook lets you perform side effects in function components:
+
+```JavaScript
+import React, { useState, useEffect } from 'react';
+
+function Example() {
+  const [count, setCount] = useState(0);
+
+  // Similar to componentDidMount and componentDidUpdate:
+  useEffect(() => {
+    // Update the document title using the browser API
+    document.title = `You clicked ${count} times`;
+  });
+
+  return (
+    <div>
+      <p>You clicked {count} times</p>
+      <button onClick={() => setCount(count + 1)}>
+        Click me
+      </button>
+    </div>
+  );
+}
+```
+
+* This snippet is based on the counter example from the previous page, but we added a new feature to it: we set the document title to a custom message including the number of clicks.Data fetching, setting up a subscription, and manually changing the DOM in React components are all examples of side effects. Whether or not you’re used to calling these operations “side effects” (or just “effects”), you’ve likely performed them in your components before.
+
+* You can think of useEffect Hook as componentDidMount, componentDidUpdate, and componentWillUnmount combined.
